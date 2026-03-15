@@ -1,0 +1,6 @@
+Letter Game.
+
+To play the game, you need to enter the difficulty first(1, 2, or 3) with 1 being the easiest and 3 being the hardest. 
+After that, the game will start and the computer will input a random number. 
+You need to write a word with the same total number of letters as that random number. 
+Also, strictly write your answers in lowercase. Thank you and have fun!
